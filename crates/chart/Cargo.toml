@@ -10,6 +10,7 @@ workspace = true
 
 [dependencies]
 gridz-core = { workspace = true }
+gridz-formula = { workspace = true }
 gridz-model = { workspace = true }
 gridz-calc = { workspace = true }
 gridz-numfmt = { workspace = true }

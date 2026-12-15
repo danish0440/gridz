@@ -14,8 +14,11 @@ name = "gridz-cli"
 path = "src/main.rs"
 
 [dependencies]
+gridz-sandbox = { workspace = true }
 gridz-engine = { workspace = true }
 gridz-mcp = { workspace = true }
+# `mcp`: the closed-app choice and starting the desktop app beside the CLI.
+craft-control = { workspace = true, features = ["agents"] }
 serde_json = { workspace = true }
 log = { workspace = true }
 # `check`: validating the packages GridZ writes (content types, relationships).

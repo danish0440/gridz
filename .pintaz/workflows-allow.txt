@@ -1,6 +1,14 @@
+actions.lock
 ci.yml
 freebsd.yml
+house-rules.yml
+lockfile.yml
+nightly-dispatch.yml
+nightly-sign.yml
+nightly.yml
 nix.yml
+notify-services.yml
 packaging-lint.yml
 release.yml
+sonarcloud.yml
 windows-arm64.yml
